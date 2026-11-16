@@ -1,4 +1,4 @@
-/*lass StudentData
+/*class StudentData
 {
     id;
     fname;
@@ -15,7 +15,7 @@ get data()
 
 console.log("----------------");
 
-class Employee
+export class Employee
 {
     eid;
     ename;
@@ -50,9 +50,10 @@ class Employee
 
 
 }
+/*
 //object
 let e1 = new Employee(101, "Poonam", "India", "Dev",800000);
 e1.getInfo();
 
 let e2 = new Employee(102, "Kiran");
-e2.getInfo();
+e2.getInfo();*/

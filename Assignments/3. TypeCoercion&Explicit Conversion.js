@@ -104,7 +104,6 @@ let amount = String(price * quantity);
 console.log(`1. Total amount: ${amount}`);
 console.log("Type of amount: ", typeof(amount));
 console.log("-------------------------------");
-
 //#2. UI Price + Tax
 let price2 = "1000";
 let tax = "200";
@@ -128,7 +127,7 @@ console.log("-------------------------------");
 //#5. UI Value and Assertion
 let actualPrice = "100";
 let expectedPrice = 100;
-//#5. Check the result of:
+//Check the result of
 console.log("5. Loose/Strict Equality");
 console.log(actualPrice == expectedPrice); // true - loose equality
 console.log(actualPrice === expectedPrice); // false - strict equality
@@ -144,10 +143,41 @@ let timeout = "30000";
 //Convert it into a number and print:
 let timeoutNum = Number(timeout);
 let typeNum = typeof(timeoutNum);
-console.log("7. ",timeoutNum);
+console.log("7.  Environment Variable ");
 console.log(`Type of ${timeoutNum} is : ${typeNum}`);
 console.log("-------------------------------");
-
-
-
-
+//#8. Order ID
+let orderId = 12345;
+let stOrderId = String(orderId); //convert into string
+let type=typeof(stOrderId);
+console.log(`Convert the order ID into a string: ${stOrderId} and its type is :  ${type} `);
+console.log("-------------------------------");
+//#9.  Boolean API Value
+console.log("9.  Boolean API Value");
+let stat = "true";
+let bstat = Boolean(stat);
+let btype = typeof(stat);
+console.log("Boolean value: ",bstat);
+console.log("Type of variable: ",btype);
+console.log( "------------------------------");
+//#10. Input Field Value
+console.log("10. Input Field Value");
+let inputQuantity = "5";
+let numQuantity = Number(inputQuantity);
+let expectedQuantity = 5;
+if (numQuantity === expectedQuantity)
+{
+    console.log("Type conversed to Number.");    
+}
+console.log("-------------------------------");
+//#11. Calculate Cart Total
+console.log("11. Calculate Cart Total");
+let cartPrice = "799";
+let cartQuantity = "2";
+let cartDiscount = "100";
+let cartAmount = (Number(cartPrice) * Number(cartQuantity)) - Number(cartDiscount);
+console.log("Cart Price: ", cartPrice);
+console.log("Cart Quantity: ", cartQuantity);
+console.log("Cart Discount : ", cartDiscount);
+console.log("Cart Total Amount :", cartAmount);
+console.log("-------------------------------");
